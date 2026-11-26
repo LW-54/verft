@@ -12,11 +12,10 @@
       "locked": {
         "lastModified": 1795709970,
         "narHash": "sha256-Tqt357B946FqoOj3BdAFjDo02kYPtZgISaziTAIe+cM=",
-        "ref": "refs/heads/main",
+        "owner": "LW-54",
+        "repo": "baugr",
         "rev": "c6fce2013d161a9ec9996a07ea51d4f48ac0dd37",
-        "revCount": 1,
-        "type": "git",
-        "url": "file:///home/lw/workspace/baugr"
+        "type": "github"
       },
       "original": {
         "owner": "LW-54",
