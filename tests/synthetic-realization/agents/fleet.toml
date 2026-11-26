@@ -1,0 +1,3 @@
+id = "fleet"
+description = "Synthetic top-level fleet superagent"
+contains = ["node-a"]

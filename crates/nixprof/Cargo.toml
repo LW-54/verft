@@ -1,0 +1,16 @@
+[package]
+name = "nixprof"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Standalone Nix eval/build profiler with transparent PATH shim, SVG flamegraphs, Speedscope timelines, cache-diff analysis, and Prometheus telemetry."
+
+[dependencies]
+clap.workspace = true
+inferno.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

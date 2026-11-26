@@ -1,0 +1,8 @@
+id = "target-stub"
+description = "Minimal non-piercing NixOS substrate test fixture"
+
+[offer."target:os"]
+arch = "x86_64-linux"
+
+[use]
+"cfg:hostname" = true

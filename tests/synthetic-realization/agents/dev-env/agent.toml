@@ -1,0 +1,5 @@
+id = "dev-env"
+description = "Synthetic development shell fixture"
+
+[offer."dev:shell".synthetic]
+needs_cc = false

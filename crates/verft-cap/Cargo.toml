@@ -1,0 +1,18 @@
+[package]
+name = "verft-cap"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Linux CLONE_NEWNS + PR_SET_PDEATHSIG ephemeral capability session supervisor with DAG deduplication and scoped RAM-tmpfs ssh-agent."
+
+[dependencies]
+clap.workspace = true
+rustix.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+toml.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,36 @@
+strict = true
+
+[promises."target:os"]
+description = "Synthetic target operating system architecture contract"
+cardinality = "exclusive"
+keyed = false
+
+[promises."target:os".payload]
+arch = { type = "string", required = true, description = "Target Nix system tuple" }
+
+[promises."cfg:hostname"]
+description = "Host identifier configuration slot"
+cardinality = "exclusive"
+keyed = false
+
+[promises."cfg:hostname".payload]
+name = { type = "string", required = true, description = "Hostname value" }
+
+[promises."app:feature"]
+description = "Key-from-payload broadcast feature flag"
+cardinality = "broadcast"
+keyed = false
+key_from_payload = "feature"
+default_tags = ["synthetic"]
+
+[promises."app:feature".payload]
+feature = { type = "string", required = true, description = "Feature name" }
+enabled = { type = "boolean", required = true, description = "Feature toggle" }
+
+[promises."dev:shell"]
+description = "Declarative development shell contract"
+cardinality = "exclusive"
+keyed = true
+
+[promises."dev:shell".payload]
+needs_cc = { type = "boolean", required = false, description = "Whether a C toolchain is required" }

@@ -1,0 +1,9 @@
+id = "node-a"
+description = "Synthetic host superagent composed from target-stub and app-tool"
+contains = [
+  "target-stub",
+  "app-tool",
+]
+
+[internal.offer."cfg:hostname"]
+name = "node-a"

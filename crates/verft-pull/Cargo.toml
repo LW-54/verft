@@ -1,0 +1,18 @@
+[package]
+name = "verft-pull"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Minimal zero-eval host TUF autonomous pull convergence daemon with Ed25519 verification, persisted failedEpochs, alpha survival probes, and atomic rollback."
+
+[dependencies]
+clap.workspace = true
+ed25519-dalek.workspace = true
+rustix.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+
+[lints]
+workspace = true

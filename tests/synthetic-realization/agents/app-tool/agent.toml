@@ -1,0 +1,12 @@
+id = "app-tool"
+description = "Synthetic standalone-capable tool verifying W-Std packaging and broadcast consumption"
+
+[offer."app:feature"]
+feature = "status-banner"
+enabled = true
+tags = ["cli"]
+
+[use."app:feature"]
+key = "features"
+cardinality = "broadcast"
+selector = { kind = "inter", left = "synthetic", right = "cli" }
